@@ -1,4 +1,5 @@
-# NIFTY50 <img width="1200" height="471" alt="image" src="https://github.com/user-attachments/assets/c6950bc4-92ae-40a2-b9f4-b12ac8b21964" />
+# NIFTY50 <img width="1200" height="720" alt="image" src="https://github.com/user-attachments/assets/6fd937a2-835c-4d78-b4f3-543b17c5f1af" />
+
 
 ## 🚀 Project Overview
 
