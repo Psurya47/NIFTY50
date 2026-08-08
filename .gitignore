@@ -1,0 +1,9 @@
+NIFT50_Cleaned_Data.csv
+*.csv
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+*.xlsx
+.ipynb_checkpoints/
